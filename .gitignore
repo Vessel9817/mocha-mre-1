@@ -1,0 +1,15 @@
+# IDEs
+/.idea
+/.vs
+/.vscode
+
+# Dependencies
+/node_modules
+
+# Testing
+/coverage
+/tmp
+/temp
+
+# Secrets
+/.git
